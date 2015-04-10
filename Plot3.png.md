@@ -1,0 +1,1 @@
+![Plot3](https://github.com/rfoxfa/Exploratory_Data_Analysis/blob/master/Course%20Project%201/plot3.png)
